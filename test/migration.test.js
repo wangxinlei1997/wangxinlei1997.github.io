@@ -54,7 +54,12 @@ test('blue theme, navigation, search, archive calendar and article features are 
   const home = read('index.html');
   assert.ok(home.includes('/css/m3e.css') && home.includes('/css/blue.css'));
   assert.ok(home.includes('data-appearance="auto"'));
-  for (const route of ['/tags/', '/categories/', '/archives/', '/about/', '/friends/', 'https://xiaob.work/tools']) assert.ok(home.includes(route));
+  const nav = home.match(/<nav\b[^>]*>[\s\S]*?<\/nav>/)?.[0] || '';
+  const links = [...nav.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
+  for (const route of ['/tags/', '/categories/', '/archives/', '/about/', '/friends/']) assert.ok(links.includes(route));
+  assert.equal(links[links.indexOf('/archives/') + 1], '/drift/');
+  assert.doesNotMatch(nav, />\s*工具\s*<\/a>/);
+  assert.ok(read('drift/index.html').includes('href="https://drift.xiaob.work/"'));
   assert.ok(home.includes('insight.js'));
   assert.ok(read('archives/index.html').includes('calendar-days'));
   assert.ok(read('friends/index.html').includes("King&#39;s Studio") || read('friends/index.html').includes("King's Studio"));

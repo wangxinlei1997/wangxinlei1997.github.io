@@ -1,0 +1,55 @@
+Drift 漫游电台  /  音乐与画面
+
+01   Holizna（Luke Holizna / HoliznaCC0）· CC0 1.0 Universal
+     https://creativecommons.org/publicdomain/zero/1.0/
+     https://allmylinks.com/lukedholizna
+     https://opengameart.org/users/holizna
+
+Saturation  /  Public Domain Lofi
+48 秒产品短片、风过沙丘的两组实录、唱片架及场景试听
+https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/saturation-lofi-calm-relaxed/
+https://drive.google.com/file/d/1bZnUN_dLaQKj579Vzf08K2dAGDoHTyi_/view
+
+Ease into Night  /  Public Domain Lofi
+唱片架及场景试听
+https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/ease-into-night-lofi-relax-chill/
+https://drive.google.com/file/d/1PLdhS9neHv3Scmhs1Guv0mkl2fyqrC_e/view
+
+Letting Go Of The Past  /  Happy Lo-Fi (Lofi Collection)
+落日海岛律动实录、唱片架及场景试听
+https://opengameart.org/content/happy-lo-fi-lofi-collection
+https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/letting-go-of-the-past/
+
+02   Drift 原创器乐
+
+Last Table       /  Blue Hour Trio  /  Satin          冬日壁炉律动实录
+A Glass of Rain  /  Blue Hour Trio  /  Night Windows  唱片架及场景试听
+Under the Ice    /  Polar Tapes     /  Blue Depths    唱片架及场景试听
+
+03   声音制作
+
+短片选取原曲片段，调整均衡和响度，与十处环境声同步混音。
+唱片架提供五段约 24 至 32 秒的试听，在乐句边界交叠，均衡响度后转为 AAC。
+每处环境声均有独立的 24 秒试听版本。驼队脚步来自场景的触地动作。
+海岸、森林、炉火等取自开放录音。宇航服内的气流和风机声为合成效果。
+录音作者、来源与许可见同目录的 ambience.txt。
+
+04   画面与动效
+
+产品短片中的轨道、浅海、海岛、沙丘、雨庭、林间小屋、壁炉、
+雾湖、极光与原野来自 Drift 三维场景，使用专门运镜和播放器画面，
+经剪辑、调色与字幕合成。首屏静帧采用实机镜头和图像生成辅助后期。
+片头挥手和星空原野循环使用三维动画独立渲染。场景试听使用电台画面静帧。
+律动实录将同一机位下的自然运动与音乐联动分别渲染，按帧配对后共用一条音轨。
+切换开关只改变可见画面。完整电台在播放时实时驱动场景。
+32 秒同屏对照片选用同一批原始渲染帧，分别为横屏与竖屏取景。
+配乐依次为 Last Table、Letting Go Of The Past 和 Saturation。
+两版共用同一混音。章节之间做短淡入淡出，进度波形取自实录音轨。
+三维资产、纹理、星图与地球影像来源见同目录的 scenery.txt。
+Drift 是独立制作的电台，未获得 NASA 或素材提供方的背书。
+
+字体    DM Sans，SIL OFL 1.1 · dm-sans.txt
+        Drift Tide，思源宋体简体中文 Light 的改名子集，SIL OFL 1.1 · tide-license.txt
+
+网站    https://drift.xiaob.work/
+曲库    https://drift.xiaob.work/credits.html

@@ -1,0 +1,32 @@
+# 环境声制作与授权
+
+所有取用的外部录音均来自 Freesound，素材页面标注 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。保留下列作者及原始声音页供追溯。轨道漂流的气流和风机、雨庭风铃由本项目合成。
+
+声场经过截取、重采样、去除低频振动、频段平衡、交叉淡化、立体声空间处理和响度控制。环境声音量独立。波峰变化另以每秒 20 帧记录，供泡沫响应使用。播放时使用短交叠消除浏览器解码填充的差异。
+
+| 场景或声源 | 时长 | 响度 | 录音与作者 |
+|---|---:|---:|---|
+| 落日海岛 | 92.25 s | -22.1 LUFS | [Gentle small waves lapping on shore.wav by Alex_hears_things](https://freesound.org/s/352356/)、[Waves gentle med cu lake water TTP 24-96 180618.wav by TRP](https://freesound.org/s/573191/) |
+| 松林木屋 | 94.25 s | -22.0 LUFS | [sfx_amb_forest_spring_afternoon-01.wav by bajko](https://freesound.org/s/385280/)、[Birds forest singing. Dawn chorus. by SamsterBirdies](https://freesound.org/s/639984/) |
+| 冬日壁炉 | 74.25 s | -22.4 LUFS | [Fireplace crackling wood little flame.wav by BonnyOrbit](https://freesound.org/s/484338/)、[Fireplace Burning by AugustSandberg](https://freesound.org/s/508844/) |
+| 星光原野 | 79.25 s | -24.0 LUFS | [Night Crickets Ambience on Rural Property by OwlStorm](https://freesound.org/s/320145/)、[Countryside at the night crickets by Martin.Sadoux](https://freesound.org/s/422582/) |
+| 轨道漂流 | 88.25 s | -24.0 LUFS | 原创合成 |
+| 极光渔港 | 89.25 s | -22.1 LUFS | [Gentle lapping lake water waves cottage 24 96 180721.wav by TRP](https://freesound.org/s/573163/)、[AMBLake Water moving under ice, lake ambience in a windy forest, Stora Alljungen, Sweden by vhio](https://freesound.org/s/790541/) |
+| 枫庭听雨 | 77.25 s | -22.1 LUFS | [Rain on leaves by SamsterBirdies](https://freesound.org/s/584272/)、[Soft Rain in Forest Raindrops fall on leaves by Borgory](https://freesound.org/s/678435/) |
+| 珊瑚浅海 | 87.25 s | -22.1 LUFS | [Sea underwater with waves, crustacean chirps and bubbles by felix.blume](https://freesound.org/s/705054/) |
+| 风过沙丘 | 95.25 s | -24.0 LUFS | [Gale In The Dunes by Kinoton](https://freesound.org/s/393567/) |
+| 晨雾湖岸 | 82.25 s | -22.2 LUFS | [Gentle lapping lake water waves cottage 24 96 180721.wav by TRP](https://freesound.org/s/573163/)、[Birds forest singing. Dawn chorus. by SamsterBirdies](https://freesound.org/s/639984/)、[Water lapping at shore on McClintock Bay by SoundsLikeYukon](https://freesound.org/s/758708/) |
+| 海鸥一 | 4.38 s | -25.1 LUFS | [STC_moewen.flac by nikitralala](https://freesound.org/s/317676/) |
+| 海鸥二 | 4.58 s | -26.1 LUFS | [STC_moewen.flac by nikitralala](https://freesound.org/s/317676/) |
+| 林鸟一 | 5.50 s | -24.0 LUFS | [Single Blackbird at Dawn by Kinoton](https://freesound.org/s/346853/) |
+| 林鸟二 | 5.48 s | -24.1 LUFS | [Single Blackbird at Dawn by Kinoton](https://freesound.org/s/346853/) |
+| 木柴轻爆 | 4.63 s | -30.8 LUFS | [Fireplace Burning by AugustSandberg](https://freesound.org/s/508844/) |
+| 拍岸水声 | 4.80 s | -25.1 LUFS | [Water lapping at shore on McClintock Bay by SoundsLikeYukon](https://freesound.org/s/758708/) |
+| 风铃 | 7.00 s | -28.0 LUFS | 原创合成 |
+| 气泡 | 5.22 s | -26.2 LUFS | [Sea underwater with waves, crustacean chirps and bubbles by felix.blume](https://freesound.org/s/705054/) |
+
+## 驼队脚下的沙
+
+沙地动作取材于 [Félix Blume 的加州沙漠脚步录音](https://freesound.org/people/felix.blume/sounds/705513/)，原录音编号 KT_121010T005，按 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 使用。原录音为人在沙漠中慢走。选取 14 段约 0.42 秒的压沙和滑沙，折叠为单声道，过滤低频振动和过亮的摩擦声，调整包络并重采样至 24 kHz。用于骆驼足垫落地的拟音。触地时从音色组中抽取片段，避免连续重复，按前后足、体形、落地压力和镜头位置调整速度、响度、延迟和左右声像。仅入环境声混音，与音乐分析分离。
+
+公开高码率 MP3 来源文件的 SHA-256 为 `26e5cc8c93c09dc8c55881dd1d27b8c5d482fc6efac956105128b15695e8ec0a`。
