@@ -1,10 +1,13 @@
-/* A native proximity stop keeps the wheel, touch and keyboard free to move. */
-@media(prefers-reduced-motion:no-preference) and (min-height:440px){
+/* Leave touch momentum alone, including when the mobile browser bars resize. */
+@media (hover:hover) and (pointer:fine) and (min-height:440px) and (prefers-reduced-motion:no-preference){
   html{scroll-snap-type:y proximity}
   .chapter{scroll-snap-align:start}
   .orbit,.landscape,.nocturne{transform:translate3d(0,var(--depth,0px),0)}
-  .landscape,.nocturne{inset-block:-5%;height:110%}
+  .comparison{transform:translate3d(0,var(--pair-offset,0px),0)}
   .deck,.story{transform:translate3d(0,var(--float,0px),0)}
+}
+@media(prefers-reduced-motion:no-preference) and (min-height:440px){
+  .landscape,.nocturne{inset-block:-5%;height:110%}
 }
 .chapters{position:fixed;z-index:2;right:clamp(10px,1.4vw,42px);top:50%;transform:translateY(-50%);display:grid;gap:1px}
 .chapters a{position:relative;justify-content:center;width:32px;height:32px;color:#fffdf7c9}
@@ -304,7 +307,7 @@
 .chapter{overflow:clip}
 @media(prefers-reduced-motion:no-preference){
   .nocturne{inset-block:-5%}
-  .comparison{inset-block:-3.5%;transform:translate3d(0,var(--pair-offset,0px),0)}
+  .comparison{inset-block:-3.5%}
 }
 @media(max-width:1080px){
   .down{font-size:13px}

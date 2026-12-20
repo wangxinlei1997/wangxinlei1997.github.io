@@ -14,6 +14,7 @@
     ['lake', '晨雾湖岸', '湖水与晨鸟', 46]
   ].map(([id, name, sound, center]) => ({id, name, sound, center}));
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const desktopScroll = matchMedia('(hover: hover) and (pointer: fine) and (min-height: 440px)');
   const compact = matchMedia('(max-width: 940px)');
   const orbit = $('#orbit'), motion = $('#motion');
   const stations = $('#stations'), scale = $('.scale');
@@ -725,8 +726,7 @@
   });
   nightMotion.addEventListener('click', () => { animateNight = !animateNight; nightMotionState(); });
 
-  // Native scroll snapping handles input. Only the background and sleeve
-  // offsets are driven by scroll position; the text stays in normal flow.
+  // Keep chapter and playback state current even when parallax is disabled.
   let activeChapter = -1, scrollFrame;
   function viewport() {
     scrollFrame = 0;
@@ -752,7 +752,7 @@
     if (coverVisible !== visible) { coverVisible = visible; cover(); }
     const nightShown = bounds[bounds.length - 1].top < height;
     if (nightVisible !== nightShown) { nightVisible = nightShown; clock(); nightMotionState(); }
-    if (reduced.matches) return;
+    if (reduced.matches || !desktopScroll.matches) return;
     bounds.forEach((rect, i) => {
       if (rect.bottom < 0 || rect.top > height) return;
       const offset = Math.max(-1, Math.min(1, -rect.top / height));
